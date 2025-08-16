@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taskadia — Account & Data Deletion</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+          Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        color: #101828;
+      }
+      header {
+        background: #0ea5e9;
+        color: white;
+        padding: 32px 20px;
+      }
+      main {
+        max-width: 820px;
+        margin: -24px auto 64px;
+        background: white;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 10px 30px rgba(2, 6, 23, 0.1);
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 12px;
+      }
+      h2 {
+        font-size: 20px;
+        margin-top: 28px;
+      }
+      code,
+      .pill {
+        background: #f2f4f7;
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+      a {
+        color: #0ea5e9;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      footer {
+        max-width: 820px;
+        margin: 0 auto 40px;
+        color: #475467;
+        padding: 0 28px;
+      }
+      .note {
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Taskadia — Account & Data Deletion</h1>
+      <p>Delete your Taskadia account and associated data.</p>
+    </header>
+
+    <main>
+      <p>
+        This page explains how to permanently delete your Taskadia account and
+        all associated data stored in our systems (including authentication
+        records and in‑app progress held in Firebase).
+      </p>
+
+      <h2>Delete directly in the app (recommended)</h2>
+      <ol>
+        <li>Open the <strong>Taskadia</strong> app.</li>
+        <li>
+          Go to <span class="pill">Settings → Account → Delete Account</span>.
+        </li>
+        <li>Confirm the deletion in the prompt.</li>
+      </ol>
+      <p>
+        Once confirmed, your account and associated data are scheduled for
+        permanent deletion. You will be signed out automatically.
+      </p>
+
+      <h2>If you can’t access the app</h2>
+      <p>Request deletion via email:</p>
+      <ul>
+        <li>
+          Email:
+          <a
+            href="mailto:anthonysfeir9@icloud.com?subject=Account%20Deletion%20Request"
+            >anthonysfeir9@icloud.com</a
+          >
+        </li>
+        <li>
+          Subject line: <span class="pill">Account Deletion Request</span>
+        </li>
+        <li>
+          Include the email address you used to register and any relevant
+          details to help us locate the account.
+        </li>
+      </ul>
+
+      <h2>What data is deleted</h2>
+      <ul>
+        <li>
+          Authentication account (email/password) in Firebase Authentication
+        </li>
+        <li>
+          User profile & progress data in Firebase (e.g., tasks, quests,
+          rewards)
+        </li>
+      </ul>
+
+      <h2>Processing time</h2>
+      <p>
+        Deletion requests are processed within <strong>7 days</strong>. Some
+        backups or logs may persist for up to 30 days for security/compliance,
+        after which they are purged.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        If you have any questions about your data or this process, contact us at
+        <a href="mailto:anthonysfeir9@icloud.com">anthonysfeir9@icloud.com</a>.
+      </p>
+
+      <div class="note">
+        <strong>Note:</strong> Deletion is permanent and cannot be undone.
+      </div>
+    </main>
+
+    <footer>
+      <small>© <span id="y"></span> Taskadia</small>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
